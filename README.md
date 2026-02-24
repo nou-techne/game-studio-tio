@@ -51,7 +51,12 @@ The seven-layer pattern stack maps directly to co-op.us's e/H-LAM/T+S dimensions
 
 ## Documentation
 
-- **[GAPS_AND_OPPORTUNITIES.md](./GAPS_AND_OPPORTUNITIES.md)** — Full analysis; source TIO gaps for this context
+### Gaps & Opportunities (living analysis — read in sequence)
+- **[GAPS_AND_OPPORTUNITIES.md](./GAPS_AND_OPPORTUNITIES.md)** — v1: co-op.us Enterprise context
+- **[GAPS_AND_OPPORTUNITIES_v2_WORKCRAFT.md](./GAPS_AND_OPPORTUNITIES_v2_WORKCRAFT.md)** — v2: Workcraft Enterprise federation (supersedes v1 for Workcraft scope)
+- **[GAPS_AND_OPPORTUNITIES_v3_BIOREGIONAL.md](./GAPS_AND_OPPORTUNITIES_v3_BIOREGIONAL.md)** — v3: Workcraft × Bioregional Swarms (extends v2 for ecological coordination domain)
+
+### Studio Reference
 - **[ADAPTATION_NOTES.md](./ADAPTATION_NOTES.md)** — What changed from the source TIO and why
 - **[ROLE_TEMPLATE.md](./ROLE_TEMPLATE.md)** — Standard template for all role artifacts
 - **[roles/](./roles/)** — Individual role artifacts
@@ -64,7 +69,9 @@ The seven-layer pattern stack maps directly to co-op.us's e/H-LAM/T+S dimensions
 - [Source TIO](https://github.com/nou-techne/tio)
 - [co-op.us](https://co-op.us)
 - [Workcraft (Federated Extension)](https://github.com/Roots-Trust-LCA/workcraft)
+- [Workcraft Professional TIO](https://github.com/nou-techne/workcraft-pro-tio) — Phase 4 epics WC-040–044 (Bioregional Nodes)
 - [Techne](https://github.com/nou-techne/nou-techne)
+- [Bioregional Swarms PRD](https://github.com/owockibot) — Kevin Owocki, 2026-02-24 (triggering document for v3)
 
 ---
 
