@@ -14,7 +14,21 @@
 
 The v2 report extended the studio's scope from single-hub coordination (v1) to the federated Workcraft forest (v2). This report extends it again — from an organizational federation to a **multi-domain coordination protocol** capable of governing ecological systems at bioregional scale.
 
-Kevin Owocki's Bioregional Swarms PRD is not a request for a new product. It is a recognition that the coordination problem facing the Colorado River Basin — 40 million people, 7 states, dozens of tribes, NGOs, and federal agencies with no shared ledger of what's working — is **structurally identical** to the multi-hub federation problem Workcraft Phase 3 solves.
+The premise, articulated by Kevin Owocki with @omniharmonic and @ethereumboulder collaborators (February 2026):
+
+> *The nation-state is an awkward container for solving ecological and economic problems. Watersheds do not respect borders. Food systems do not care about political ideology. Climate impacts do not stop at customs checkpoints. Increasingly, the most meaningful unit of coordination is not the country, but the bioregion.*
+
+> *Bioregions create shared fate. People upstream and downstream are connected whether they acknowledge it or not. This shared fate creates the conditions for shared stewardship and shared investment.*
+
+From shared fate, three coordination pillars emerge:
+
+| Pillar | Kevin's framing | Workcraft equivalent |
+|--------|----------------|---------------------|
+| **Bioregional Financing Facility** | Capital that circulates locally; returns measured in ecological health + social cohesion, not only financial yield | WC-021 Patronage Engine + WC-042 Bioregional Financing Facility |
+| **AI Swarms** | "Decision support for the commons, not centralized planners" — distributed intelligence that senses, analyzes, coordinates without replacing human judgment | WC-028 Agent Participation + WC-043 Graduated Agent Authority |
+| **Knowledge Commons** | "Owned by no one. Used by everyone. Collective memory that compounds over time." | WC-005 Knowledge Chain + WC-041 Ecological Knowledge Commons |
+
+Kevin Owocki's Bioregional Swarms PRD (2026-02-24) is not a request for a new product. It is a recognition that the coordination problem facing the Colorado River Basin — 40 million people, 7 states, dozens of tribes, NGOs, and federal agencies with no shared ledger of what's working — is **structurally identical** to the multi-hub federation problem Workcraft Phase 3 solves.
 
 The overlaps are not superficial:
 
@@ -241,6 +255,10 @@ The bioregional hub IS the Phase 3 pilot. It exercises every Phase 3 capability:
 
 The co-op.us patronage formula currently recognizes four contribution types: labor, revenue, capital, community. The bioregional context introduces a fifth: **ecological stewardship** — the measurable, verified work of monitoring, restoring, and sustaining a living system.
 
+Kevin's framing is precise on this: returns from a bioregional financing facility are "measured not only in financial yield, but in ecological health, social cohesion, and long-term resilience." This is not a values statement — it is an accounting requirement. If the system only measures financial returns, it will optimize for financial returns and degrade the ecological and social conditions it was meant to steward. The measurement model determines the outcome.
+
+Adding Ecological Stewardship as a patronage weight category makes this concrete: a rancher who submits verified water quality data, a tribal member who contributes traditional knowledge, a conservation volunteer who completes a riparian survey — all earn co-op membership weight alongside the engineer who ships code and the steward who governs. The system makes ecological health a first-class economic signal.
+
 Adding Ecological Stewardship as a patronage weight category has implications beyond the bioregional pilot. Any Workcraft hub could adopt it. A software cooperative whose developers work in a specific place could weight ecological contributions by members who participate in watershed restoration. A creative studio in Boulder could recognize its members' contributions to the local commons alongside their professional contributions.
 
 The economic primitive is: **verified ecological contribution earns co-op membership weight.** This aligns economic incentives with ecological stewardship in a way that no existing accounting system supports. Habitat (the Economic Habitat Matrix) is designed for exactly this — organizations that track both economic and ecological value flows.
@@ -289,7 +307,11 @@ A bioregional hub in the World of Workcraft cultural track has a **place-grounde
 
 The Colorado River crisis (Lake Powell/Mead at historic lows, 7 states in conflict, 1922 Compact failing to address 21st century conditions) creates political will for new coordination tools. No single state, agency, or NGO can credibly offer a neutral coordination layer — any actor with institutional interests is suspected of advancing them.
 
-A cooperative (RegenHub, LCA) operating as the neutral convener of a Workcraft hub — with open source protocol, onchain transparency, member-owned governance, and no profit motive — has a credibility profile that no existing actor in the basin possesses. The cooperative form is the legal and organizational architecture for neutrality.
+The vision Kevin articulates is explicit about this: capital should circulate locally, agents should act as "decision support for the commons, not centralized planners," and the Knowledge Commons should be "owned by no one, used by everyone." These are not design preferences — they are load-bearing political requirements. Any system that appears to concentrate control (in an agency, a startup, a foundation, or even a well-meaning cooperative) will fail to earn the trust of the full stakeholder set.
+
+A cooperative (RegenHub, LCA) operating as the neutral convener of a Workcraft hub — with open source protocol, onchain transparency, member-owned governance, and no profit motive — has a credibility profile that no existing actor in the basin possesses. The cooperative form is the legal and organizational architecture for neutrality. It embodies "owned by no one, used by everyone" in a legally enforceable structure.
+
+The "shared fate" premise also provides a design heuristic for bridge formation: two hubs should form a bridge when they share ecological fate, not just organizational interest. The Colorado River Basin hub and a Phoenix municipal water cooperative share downstream fate from Lee's Ferry. That shared fate is a natural bridge covenant condition — not a technical parameter but a recognition that connection is already there, waiting to be made legible.
 
 This is where Techne's core capability (building coordination infrastructure as cooperative commons) becomes directly relevant to a multi-billion-dollar coordination problem that the market cannot solve and governments have failed to solve in 100 years.
 
